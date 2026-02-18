@@ -80,3 +80,14 @@ venv
 # Firebase
 .firebase/
 firebase-debug.log
+
+node_modules/
+server/server/
+venv/
+__pycache__/
+*.pyc
+.env
+*.h5
+*.pt
+*.pth
+
